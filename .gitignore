@@ -1,0 +1,18 @@
+# Dependências
+node_modules/
+
+# Dados do usuário (não commitar!)
+data/
+*.db
+
+# Builds
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
